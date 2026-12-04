@@ -31,8 +31,8 @@ We perform data preprocessing by keeping the data of all 50 states and Washingto
 Training set: 2012–2020    
 Validation set: 2021–2022    
 Test set: 2023–2025    
-3. We use 3 models, linear regression, decision tree regressor, and random forest regressor to predict the obesity prevalence in the next year. Max depth selection is performed on decision tree regressor and random forest regressor.
-4. $R^2$ and MSE of the 3 models are reported on the test set.
+3. We use 4 models, linear regression, decision tree regressor, random forest regressor, and Ridge regression to predict the obesity prevalence in the next year. Max depth selection is performed on decision tree regressor and random forest regressor and alpha value selection is performed on the Ridge regression model.
+4. $R^2$ and MSE of the 4 models are reported on the test set.
 
 ## Insights
 
