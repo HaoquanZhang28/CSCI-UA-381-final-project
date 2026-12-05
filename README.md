@@ -38,21 +38,15 @@ The education analysis requires values for all 4 education groups in a state and
 
 ## Analysis
 
-- **State trends.**
-
-We plot the yearly unweighted mean of obesity prevalence across states. 
+- **State trends:** We plot the yearly unweighted mean of obesity prevalence across states. 
 For each state or district, we fit a linear model and report the slope for each year. 
 We also compare the spread across states from 2011 through 2013 and from 2023 through 2025.
 
-- **Education gaps.**
-
-We plot the obesity prevalence for 4 education groups. 
+- **Education gaps:** We plot the obesity prevalence for 4 education groups. 
 The main gap is the prevalence among adults with less than a high school education minus the prevalence among college graduates. 
 We calculate the gap within each state or district and each year, find the average, and fit trends separately on 2011-2017 and 2018-2025.
 
-- **Daily behavior and income.**
-
-We join overall obesity prevalence and behavioral estimates by state and year. 
+- **Daily behavior and income:** We join overall obesity prevalence and behavioral estimates by state and year. 
 PCA (principal component analysis) is used to summarize the 4 physical activity guidelines into a combined activity score, while "no leisure time activity" remains a separate measure.
 We then used Pearson correlations to see how these activities associate with the obesity trends across years.
 Fruit and vegetable consumption is only available for four survey years (2017, 2019, 2021, 2025), so it is analyzed separately and not combined with the activity measures.
@@ -79,6 +73,7 @@ The MSEs are also used in the alpha value selection on Ridge regression model.
 5. $R^2$ and MSE of the 4 models are reported on the test set.
 
 | Model | Test R^2 | Test MSE |
+|---|---|---|
 | Ridge regression | 0.882947 | 1.783735 |
 | Linear regression | 0.882937 | 1.783876 |
 | Last-year baseline | 0.880307 | 1.823958 |
@@ -87,45 +82,35 @@ The MSEs are also used in the alpha value selection on Ridge regression model.
 
 ## Insights
 
-- **The average education gap didn't widen.**
-
-The average gap between adults with less than a high school education and college graduates was roughly flat from 2011 to 2017, dropped by about 2 points in 2018, and has been roughly flat in the following years.
+- **The average education gap didn't widen.** The average gap between adults with less than a high school education and college graduates was roughly flat from 2011 to 2017, dropped by about 2 points in 2018, and has been roughly flat in the following years.
 Only 9 of 51 states and district have a widening gap, and none of those trends is significant. 
 Five states have a significantly narrowing gap. 
 The income groups show the same pattern that obesity rose in every group. 
 However, it rose more in the highest income group than in the lowest, so the income gap has narrowed.
 
-- **Next-year prediction.**
-
-Ridge regression and linear regression reduced the test MSE by about 2% relative to carrying forward the previous year's rate.
+- **Next-year prediction.** Ridge regression and linear regression reduced the test MSE by about 2% relative to carrying forward the previous year's rate.
 The baseline performed over the 2 tree-based models in every test year and it performed better in 2025.
 
-- **Other findings.**
-
-The national average (unweighted mean across states) rose from about 27.6% in 2011 to about 33.5% in 2021 and has been flat since.
+- **Other findings.** The national average (unweighted mean across states) rose from about 27.6% in 2011 to about 33.5% in 2021 and has been flat since.
 Although the obesity prevalence rose in all income groups, the gap between the highest and lowest income groups narrowed. 
 Low fruit intake and no leisure-time activity were associated with higher obesity prevalence.
 
-- **Limitations.**
-
-The behavior results are associations between states, not causal effects, and the models do not control for other differences between states.
+- **Limitations.** The behavior results are associations between states, not causal effects, and the models do not control for other differences between states.
 Fruit and vegetable data cover only four years, and the activity guidelines cover six.
 The prediction comparison covers 3 test years, from 2023 through 2025. 
 Please see the Insight section in the Jupyter notebook for more specific details on other limitations.
 
-- **Conclusion:**
-
-Education gaps in adult obesity have not widened since 2011, and next-year state obesity can be predicted accurately, mainly because it changes little from year to year.
+- **Conclusion.** Education gaps in adult obesity have not widened since 2011, and next-year state obesity can be predicted accurately, mainly because it changes little from year to year.
 
 ## Contributions
 
-- ** Haoquan Zhang hz4054 ** - 
+- Haoquan Zhang hz4054
 1. Proposed the dataset, main ideas and questions.
 2. Co-authored the project proposal.
 3. Implemented part 1, 2, 6, 7: Data fetching and exploration, data preprocessing, prepare data for prediction, compare prediction models; created requirements.txt.
 4. Wrote README.
 
-- ** Saloni Gupta sg8591 ** - 
+- Saloni Gupta sg8591
 1. Expanded the analysis by proposing in-depth questions.
 2. Co-authored the project proposal.
 3. Implemented part 3, 4, 5, 8: compare state trends, measure education gaps, compare obesity with daily behavior and income, final insights.
