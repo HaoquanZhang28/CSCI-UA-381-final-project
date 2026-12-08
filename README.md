@@ -31,7 +31,7 @@ Random seeds from the decision tree and random forest regressor are fixed with `
 
 We use a CSV export of the public dataset: Nutrition, Physical Activity, and Obesity - Behavioral Risk Factor Surveillance System. 
 The dataset can be downloaded from the U.S. Government's Open Data website. 
-Please refer to the link: https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system.
+Please refer to the link: https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f39ce.
 Download the CSV from this link and save it as `export.csv`. 
 The data covers 50 states and Washington, DC, from 2011 to 2025. 
 We keep the 50 states and Washington, DC, check for duplicate records, and separate the overall adult obesity estimates from the education-level estimates. 
